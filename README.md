@@ -277,3 +277,16 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ---
 
 **⚠️ Use responsibly. Happy hunting!**
+
+## Research stewardship / Gestión de la investigación
+
+Documentar procedencia, finalidad, plazo de conservación y eliminación de conjuntos de datos; usar muestras sintéticas en material público.
+
+| Review area | Required evidence |
+| --- | --- |
+| Authorization | Written scope and permitted disclosure, retained privately |
+| Provenance | Source, license and redistribution rights |
+| Privacy | Review of sensitive data and restricted artifacts |
+| Publication | Maintainer approval and disclosure review |
+
+Status: governance review only. This section does not document new operational functionality or imply successful security testing. Do not include sensitive evidence in public issues.
